@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center bg-fixed bg-[url('/images/bg2.png')]">
+    <!-- Flex container to align text and div side by side -->
+    <div class="flex items-center justify-between h-screen p-5">
+        <!-- Heading text -->
+         <div class="flex flex-col items-center">
+        <h1 class="text-white text-5xl mx-20">Welcome to a New Beginning</h1><br>
+       <h2 class="text-blue-300 text-2xl mb-2 mx-20 ">Ready to Express Yourself? Unleash Your Creativity </h2>
+     
+    </div>
+
+        <!-- Form container -->
+        <div class="w-80 h-[450px] border-2 border-zinc-600 rounded-lg p-4 mr-10 text-white shadow-lg">
+            <form action="/login" method="post">
+                <!-- Your form content goes here -->
+                <h1 class="text-white text-2xl mt-10">Login</h1>
+                <h2 class="text-white mb-4 text-sm">Glad you're back!</h2>
+                <input type="email" name="email" class="w-full p-1 mb-2 border-2 border-zinc-600 rounded-lg bg-transparent outline-none" placeholder="Email" required><br>
+                <input type="password" name="password" class="w-full p-1 mb-2 border-2 border-zinc-600 rounded-lg bg-transparent outline-none" placeholder="Password" required><br>
+                <input type="submit" value="Login" class="px-3 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-700 w-full cursor-pointer">
+
+                <h3 class="text-sm text-zinc-500 text-center mt-10">Don't have an account?<a href="/" class="text-blue-500">Sign up</a></h3>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
